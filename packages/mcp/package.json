@@ -48,7 +48,7 @@
     "@gramin/frontend-peg": "workspace:*",
     "@gramin/frontend-yacc": "workspace:*",
     "@gramin/reporter": "workspace:*",
-    "@modelcontextprotocol/server": "2.4.0"
+    "@modelcontextprotocol/server": "2.6.0"
   },
   "engines": {
     "node": ">=22.12.0"
